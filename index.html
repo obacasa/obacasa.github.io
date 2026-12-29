@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oba Casa</title>
+<meta name="description" content="Achados para a casa toda: cozinha, organização, limpeza, quarto e sala.">
+<meta name="theme-color" content="#FF5A36">
+<meta property="og:title" content="Oba Casa: achados para a casa toda">
+<meta property="og:description" content="Cozinha, organização, limpeza, quarto e sala.">
+<meta property="og:image" content="https://julianalavor21-cell.github.io/obacasa/logo.png">
+<meta property="og:url" content="https://julianalavor21-cell.github.io/obacasa/">
+<link rel="icon" href="logo.png"><link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--or:#FF5A36;--am:#FFC93C;--ro:#FFE3DB;--ink:#1E1B3A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--ro);color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2','DM Sans',sans-serif;font-weight:800;line-height:1;margin:0}
+p{margin:0}a{color:inherit}
+.w{max-width:1160px;margin:auto;padding-inline:16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--or);color:#fff}
+header .w{display:flex;align-items:center;gap:18px;padding-block:24px}
+header svg{width:92px;flex:none}
+h1{font-size:clamp(50px,9vw,92px);letter-spacing:-.03em;line-height:.86}
+header p{font:800 clamp(19px,2.6vw,28px)/1.1 'Baloo 2',sans-serif;margin-top:10px}
+#topo{background:var(--am);padding-block:20px 24px}
+#topo a{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);background:#fff;border-radius:24px;overflow:hidden;text-decoration:none}
+#topo img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;display:block}
+#topo a div{padding:16px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:8px}
+#topo h2{font-size:clamp(23px,4.6vw,52px);letter-spacing:-.02em}
+#topo p{font-size:clamp(14px,2vw,19px)}
+.n{font-weight:700;font-size:14px;color:#A82A08}
+.b{display:block;background:var(--or);color:var(--ink);font-weight:700;text-align:center;border-radius:14px;padding:12px 16px}
+@media(min-width:760px){header svg{width:150px}#topo a{grid-template-columns:400px minmax(0,1fr)}#topo img{height:400px}#topo a div{padding:44px;gap:16px}.n{font-size:17px}}
+</style>
+<header><div class="w">
+<svg viewBox="0 0 200 200" role="img" aria-label="Casinha sorrindo, símbolo da Oba Casa"><path d="M90 22Q100 13 110 22L180 84Q188 92 180 100Q176 104 170 104V160Q170 182 148 182H52Q30 182 30 160V104Q24 104 20 100Q12 92 20 84Z" fill="#fff"/><circle cx="74" cy="92" r="10" fill="#1E1B3A"/><circle cx="126" cy="92" r="10" fill="#1E1B3A"/><path d="M60 116H140A40 40 0 0 1 60 116Z" fill="#1E1B3A"/><path d="M76 147A40 40 0 0 0 124 147A32 26 0 0 0 76 147Z" fill="#FF5A36"/></svg>
+<div><h1>oba casa!</h1><p>Achados para a casa toda</p></div>
+</div></header>
+<section id="topo" aria-label="Achado em destaque"><div class="w"></div></section>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--ro);padding-block:12px}
+nav .w{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;min-height:44px;border:0;border-radius:22px;background:#fff;color:var(--ink);font:700 16px 'DM Sans',sans-serif;padding:0 18px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:#fff}
+#busca{width:100%;min-height:50px;border:2px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);font:16px 'DM Sans',sans-serif;padding:0 16px;margin-block:18px 4px}
+#busca::placeholder{color:#5E5B78}
+#grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-block:8px 40px}
+#grade a{background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+#grade img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;transition:transform .25s}
+#grade a:hover img{transform:scale(1.04)}
+#grade .f{overflow:hidden}
+#grade .t{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+#grade h3{font-size:20px;line-height:1.05}
+#grade p{font-size:14px;color:#4B4866}
+#grade .b{margin-top:auto;font-size:15px;padding:11px 6px}
+#nada{padding-block:24px 60px;font-size:18px}
+@media(min-width:760px){#grade{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}#grade .t{padding:18px}#grade h3{font-size:25px}#grade p{font-size:16px}}
+footer{background:var(--ink);color:#fff;padding-block:32px 44px}
+footer .w{display:grid;gap:12px}
+footer h2{font-size:34px}footer p{font-size:15px;max-width:66ch;color:#D9D6EE}
+</style>
+<main>
+<div class="w"><input id="busca" type="search" placeholder="Viu no vídeo? Digite o número ou o nome" aria-label="Buscar achado por número ou nome"></div>
+<nav aria-label="Ambientes"><div class="w" id="filtros"></div></nav>
+<div class="w"><div id="grade"></div><p id="nada" hidden>Não achei esse. Tente outro número ou uma palavra, como “panela”.</p></div>
+</main>
+<footer><div class="w"><h2>oba casa!</h2>
+<p><a href="https://www.instagram.com/obacasa.achados/" target="_blank" rel="noopener">Instagram @obacasa.achados</a></p>
+<p>Publicidade: os links desta página são de afiliado. A compra é feita no Mercado Livre, que mostra preço, medidas, prazo e avaliações. As fotos são dos anúncios.</p></div></footer>
+<script>
+{
+/* Para trocar o destaque do topo, mude este número */
+const DESTAQUE=19;
+/* número, nome, frase, ambiente, link */
+const P=[
+[19,'Aparelho de jantar 16 peças','Pratos e bowls em vidro opalino branco.','Cozinha','1cMXNGg'],
+[16,'Conjunto de panelas 10 peças','Antiaderente. Veja se serve no seu fogão.','Cozinha','2xuTX8w'],
+[21,'Mop giratório com centrífuga','Tira o excesso de água sem torcer na mão.','Limpeza','16n2wy7'],
+[10,'4 prateleiras magnéticas','Para a lateral da geladeira, sem furar.','Cozinha','1oufBCP'],
+[18,'Jogo de lençol casal 3 peças','Com elástico. Meça a altura do colchão.','Quarto e sala','1aRPPZj'],
+[20,'Tapete 2,00 x 1,40 m','Antiderrapante, para sala ou quarto.','Quarto e sala','2b42Crs'],
+[17,'Panelas de cerâmica 5 peças','O anúncio indica para indução.','Cozinha','2D64trf'],
+[8,'Escorredor de parede','Dobra quando está vazio e libera a pia.','Cozinha','15EHUC1'],
+[6,'Porta-condimentos 12 potes','Gira, para achar o tempero de uma vez.','Cozinha','1w2RuhE'],
+[7,'Porta-temperos 9 potes','Giratório, preto, com potes de vidro.','Cozinha','2itcepV'],
+[14,'Processador manual 900 ml','Pica cebola e alho sem tomada.','Cozinha','2JfvB8w'],
+[9,'Escorredor com porta-talheres','Prato em cima, copo embaixo.','Cozinha','1xLZnoQ'],
+[4,'Kit 10 potes com trava','750 ml cada, bons para marmita.','Organização','27qycRX'],
+[5,'10 caixas para geladeira','Transparentes, também para a despensa.','Organização','2pBBwtK'],
+[13,'Luminária LED com sensor','60 cm, recarregável. Acende com movimento.','Quarto e sala','12JJiqX'],
+[12,'Fruteira de chão','Quatro prateleiras para aquele canto vazio.','Organização','1MPjLpQ'],
+[15,'Escova elétrica de limpeza','Cabo longo e várias pontas.','Limpeza','2aca8vA'],
+[11,'Varal dobrável de parede','Abre para usar e fecha depois. Precisa furar.','Limpeza','22qPCvN'],
+[3,'12 organizadores empilháveis','Peças transparentes de vários tamanhos.','Organização','2rh5SLa'],
+[2,'7 organizadores de gaveta','Módulos para montar do seu jeito.','Organização','2ygKJGj'],
+[1,'5 colmeias para gaveta','Meias e roupas íntimas à vista.','Organização','1tnZJVc']
+];
+const $=i=>document.getElementById(i),z=n=>String(n).padStart(2,'0');
+const link=p=>`href="https://meli.la/${p[4]}" target="_blank" rel="sponsored noopener"`;
+const limpa=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let amb='Tudo';
+const topo=()=>{
+  const m=/^#achado-(\d+)$/.exec(location.hash),p=P.find(x=>x[0]===(m?+m[1]:DESTAQUE))||P[0];
+  document.querySelector('#topo .w').innerHTML=`<a ${link(p)}><img src="fotos/${z(p[0])}.jpg" alt="${p[1]}" width="640" height="640"><div><span class="n">Achado nº ${z(p[0])}</span><h2>${p[1]}</h2><p>${p[2]}</p><span class="b">Ver preço</span></div></a>`;
+};
+const grade=()=>{
+  const q=limpa($('busca').value.trim()).replace(/^n[º°o.]?\s*(?=\d)/,''),num=/^\d+$/.test(q);
+  const l=P.filter(p=>q?(num?p[0]===+q:limpa(p.join(' ')).includes(q)):amb==='Tudo'||p[3]===amb);
+  $('grade').innerHTML=l.map(p=>`<a ${link(p)}><div class="f"><img src="fotos/${z(p[0])}.jpg" alt="" width="640" height="640" loading="lazy"></div><div class="t"><span class="n">Achado nº ${z(p[0])}</span><h3>${p[1]}</h3><p>${p[2]}</p><span class="b">Ver preço</span></div></a>`).join('');
+  $('nada').hidden=l.length>0;
+  $('filtros').innerHTML=['Tudo','Cozinha','Organização','Limpeza','Quarto e sala'].map(a=>`<button type="button" aria-pressed="${!q&&a===amb}">${a}</button>`).join('');
+};
+$('filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=$('filtros').scrollLeft;amb=b.textContent;$('busca').value='';grade();$('filtros').scrollLeft=x});
+$('busca').addEventListener('input',grade);
+addEventListener('hashchange',()=>{topo();scrollTo(0,0)});
+topo();grade();
+}
+</script>
+</body>
+</html>
