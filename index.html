@@ -75,15 +75,16 @@ footer h2{font-size:34px}footer p{font-size:15px;max-width:66ch;color:#D9D6EE}
 </main>
 <footer><div class="w"><h2>oba casa!</h2>
 <p><a href="https://www.instagram.com/obacasa.achados/" target="_blank" rel="noopener">Instagram @obacasa.achados</a></p>
-<p>Publicidade: os links desta página são de afiliado. A compra é feita no Mercado Livre, que mostra preço, medidas, prazo e avaliações. As fotos são dos anúncios.</p></div></footer>
+<p>Publicidade: os links desta página são de afiliado. A compra é feita no Mercado Livre ou no TikTok Shop, que mostram preço, medidas, prazo e avaliações. As fotos são dos anúncios.</p></div></footer>
 <script>
 {
 /* Para trocar o destaque do topo, mude este número */
 const DESTAQUE=19;
-/* número, nome, frase, ambiente, link */
+/* número, nome, frase, ambiente, link (código do meli.la ou endereço completo) */
 const P=[
 [19,'Aparelho de jantar 16 peças','Pratos e bowls em vidro opalino branco.','Cozinha','1cMXNGg'],
 [16,'Conjunto de panelas 10 peças','Antiaderente. Veja se serve no seu fogão.','Cozinha','2xuTX8w'],
+[22,'Limpa box com 3 refis','Espátula de 26 cm para box, vidro e espelho.','Limpeza','https://vt.tiktok.com/ZS9myxHU6Sc22-KHJZa/'],
 [21,'Mop giratório com centrífuga','Tira o excesso de água sem torcer na mão.','Limpeza','16n2wy7'],
 [10,'4 prateleiras magnéticas','Para a lateral da geladeira, sem furar.','Cozinha','1oufBCP'],
 [18,'Jogo de lençol casal 3 peças','Com elástico. Meça a altura do colchão.','Quarto e sala','1aRPPZj'],
@@ -105,7 +106,7 @@ const P=[
 [1,'5 colmeias para gaveta','Meias e roupas íntimas à vista.','Organização','1tnZJVc']
 ];
 const $=i=>document.getElementById(i),z=n=>String(n).padStart(2,'0');
-const link=p=>`href="https://meli.la/${p[4]}" target="_blank" rel="sponsored noopener"`;
+const link=p=>`href="${p[4].startsWith("http")?p[4]:"https://meli.la/"+p[4]}" target="_blank" rel="sponsored noopener"`;
 const limpa=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let amb='Tudo';
 const topo=()=>{
